@@ -1,0 +1,135 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 15px 30px;
+  box-shadow: 0 0 10px #8000ff;
+}
+
+.logo {
+  color: #b84dff;
+  text-shadow: 0 0 10px #8000ff, 0 0 20px #ff00ff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #e0e0e0;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #b84dff;
+  text-shadow: 0 0 5px #ff00ff, 0 0 15px #8000ff;
+}
+
+/* Secciones */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #b84dff;
+  text-shadow: 0 0 5px #ff00ff, 0 0 15px #8000ff;
+}
+
+/* Inicio */
+.inicio img {
+  max-width: 400px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #8000ff, 0 0 30px #ff00ff;
+}
+
+/* Galería */
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.grid-galeria img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #b84dff, 0 0 40px #ff00ff;
+}
+
+/* Curiosidades */
+.curiosidades ul {
+  list-style: none;
+  padding: 0;
+}
+
+.curiosidades li {
+  margin: 10px 0;
+  padding: 10px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #8000ff;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  box-shadow: 0 0 8px #8000ff;
+}
+
+button {
+  padding: 12px;
+  background: #8000ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b84dff;
+  box-shadow: 0 0 15px #ff00ff, 0 0 30px #8000ff;
+}
+
+/* Footer */
+footer {
+  background: #1a1a1a;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px #8000ff;
+}
